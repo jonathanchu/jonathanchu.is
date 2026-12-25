@@ -21,7 +21,7 @@ canonifyURLs = true
     author = "Jonathan Chu"
     description = "Personal website of Jonathan Chu."
     keywords = "jonathan chu, engineer, engineering manager, emacs, clojure, deep learning, software engineering, IBM"
-    info = "Engineering Manager at IBM. Currently studying deep learning, dabbling with Clojure and having fun with my emacs config."
+    info = "Engineering Manager at IBM. Arguing with LLMs and still not done with my Emacs config."
     avatarurl = "images/me.jpg"
     footercontent = "ox-hugo."
 
